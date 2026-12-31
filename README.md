@@ -1,21 +1,25 @@
-# Simple monotone Venn diagrams with crosscut symmetry for every prime number of curves
+# Simple monotone Venn diagrams with iterated crosscut symmetry for every prime n ≥ 5
 
 **晦 (Tsugomori)** · Draft, 31 December 2026 · Not peer-reviewed
 
-For every prime n ≥ 5, this note constructs a simple, monotone, rotationally symmetric Venn diagram of n curves that also has crosscut symmetry in the sense of Mamakani and Ruskey. A single rule, based only on block lengths, works for all these primes. A computer check for every prime from 5 to 31 found each of the 2^n regions exactly once.
+For every prime n ≥ 5, this note constructs a simple, monotone, rotationally symmetric Venn diagram of n curves that has iterated crosscut symmetry. Mamakani and Ruskey defined this property in 2014 ([doi:10.1007/s00454-014-9605-6](https://doi.org/10.1007/s00454-014-9605-6)) and found such diagrams with 11 and 13 curves by computer. Here a single rule, based only on block lengths, works for all primes n ≥ 5. A computer check for every prime from 5 to 31 found each of the 2^n regions exactly once.
 
-The same idea gives a short proof that, for every odd n, all binary necklaces of length n can be listed so that neighbours differ in one bead.
+The same rule gives a short proof that, for every odd n, all binary necklaces of length n can be listed so that neighbours differ in one bead.
 
 ## Files
 
-- `venn.md`: the Venn diagram theorem and its proof (in Japanese)
-- `necklace.md`: the necklace theorem and its proof (in Japanese)
-- `check.js`: the program used for 5 ≤ n ≤ 29 (n = 31 was checked with a faster version)
+- [`venn.md`](venn.md): the Venn diagram theorem, its proof and the checking program (in Japanese)
+- [`necklace.md`](necklace.md): the necklace theorem, its proof and the checking program (in Japanese)
 
 ## Earlier work
 
-Simple, monotone, symmetric Venn diagrams for every prime were first published by M. Martín Salvador on 24 December 2026 (doi:10.5281/zenodo.25608250). The necklace theorem is part of the preprint "Unit-step Gray paths and cycles for necklaces" (25 December 2026). I had heard that a proof about Venn diagrams had appeared, but I had not seen either proof. I have not found crosscut symmetry for every prime in earlier work.
+**Venn diagrams.** Simple, monotone, symmetric Venn diagrams for every prime were first published by M. Martín Salvador on 24 December 2026 ([doi:10.5281/zenodo.25608250](https://doi.org/10.5281/zenodo.25608250)). For primes n ≥ 11, the diagrams built in that proof do not have crosscut symmetry (shown in the notes of `venn.md`). I have not found crosscut symmetry for every prime in earlier work. I have not tested the monotone diagrams with 17 and 19 curves found in November 2026 ([github.com/dzoba/venn17](https://github.com/dzoba/venn17)) for these symmetries.
+
+**Necklaces.** The necklace theorem is part of the preprint "Unit-step Gray paths and cycles for necklaces" by S. Sareen (25 December 2026, [doi:10.5281/zenodo.25633739](https://doi.org/10.5281/zenodo.25633739)). For prime n it also follows from earlier proofs of the Degni–Drisko conjecture by M. Aung (25 November and 5 December 2026, [github.com/emzeay/degni-drisko-conjecture](https://github.com/emzeay/degni-drisko-conjecture)) and sparklesviii23 (28 November 2026, [github.com/sparklesviii23/solved-conjectures](https://github.com/sparklesviii23/solved-conjectures)).
+
+I had heard that a proof about Venn diagrams had appeared, but the constructions here were made without seeing any of these proofs.
 
 ## Use of AI
 
-Most of the mathematics was produced by Claude (Anthropic). I chose the problem and the direction and ran the computations. No expert has checked the proof yet.
+Most of the mathematics was produced by Claude (Anthropic), in several conversations. I chose the problem and the direction and ran the computations. Claude also ran some computations. No expert has checked either proof yet.
+　
