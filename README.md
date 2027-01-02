@@ -15,14 +15,40 @@ The same rule gives a short proof that, for every odd n, all binary necklaces of
 - It is false for every odd composite n.
 - Weston's near-Venn conjecture (2003) fails there too.
 - Smallest counterexample: 9 curves, 524 regions.
+- The Ruskey–Weston survey lists it as [open](https://www.combinatorics.org/files/Surveys/ds5/VennOpenEJC.html).
+- `even.md`: the simple minimum for even n ≤ 16.
+- `every-even.md`: nearly minimal simple families, every even n.
 
 ![Nine curves, 524 regions](independent.png)
+
+## Seven curves
+
+There are exactly 56 simple symmetric 7-Venn diagrams.
+
+- All 56 were already known.
+- The 23 monotone ones were already proved complete.
+- New: there are no further non-monotone ones.
+- `seven.md` gives the proof, by computer search.
+
+## In space
+
+`space.md` uses sphere-shaped surfaces instead of curves.
+
+- The same lower bound on regions holds.
+- Every n reaches it, odd or even.
+- With rotation alone, Venn diagrams need prime n.
+- With a flip added, twice a prime also works.
+- No other number of surfaces works.
 
 ## Files
 
 - [`venn.md`](venn.md): the Venn diagram theorem, its proof and the checking program (in Japanese)
 - [`necklace.md`](necklace.md): the necklace theorem, its proof and the checking program (in Japanese)
 - [`independent.md`](independent.md): the independent family theorems, proofs and program (in Japanese)
+- [`even.md`](even.md): the even case, proofs and programs (in Japanese)
+- [`every-even.md`](every-even.md): the theorem for every even n (in Japanese)
+- [`seven.md`](seven.md): the 56 diagrams with seven curves (in Japanese)
+- [`space.md`](space.md): surfaces in space, proofs and program (in Japanese)
 
 ## Earlier work
 
@@ -35,10 +61,14 @@ The same rule gives a short proof that, for every odd n, all binary necklaces of
 - [Weston's thesis (2003)](https://webhome.cs.uvic.ca/~ruskey/Theses/thesis-Weston2003.ps.gz), which lists it as open
 - [Ruskey and Weston (2006)](https://doi.org/10.1007/s00224-005-1243-1)
 
-Jordan (2010) proved minimal families exist for all n. That proof does not make them simple. I found no earlier proof or counterexample.
+Jordan (2010) proved minimal families exist for all n. That proof does not make them simple. I found no earlier proof or counterexample. I also found no nearly minimal simple families earlier.
+
+**Seven curves.** The survey already believed its [list](https://www.combinatorics.org/files/Surveys/ds5/ds5v3-2005/nonmonotone.html) was complete. A [2020 note](https://lsusmath.rickmabry.org/rmabry/venn/M2isBrunnian/M2supp/MathMag-M2isBrunnian-supp2.html) still called this unknown. I found no earlier proof.
+
+**In space.** I found no earlier work on these symmetric families. The four-sphere example was already known. The plane diagrams follow [Griggs, Killian and Savage](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v11i1r2).
 
 I had heard that a proof about Venn diagrams had appeared, but the constructions here were made without seeing any of these proofs.
 
 ## Use of AI
 
-Most of the mathematics was produced by Claude (Anthropic), in several conversations. I chose the problem and the direction and ran the computations. Claude also ran some computations. For `independent.md`, Claude also proposed the problem. No expert has checked any of these proofs yet.
+Most of the mathematics was produced by Claude (Anthropic), in several conversations. I chose the problem and the direction and ran the computations. Claude also ran some computations. For `independent.md` and `seven.md`, Claude also proposed the problem. The cross-section idea behind `space.md` was mine. No expert has checked any of these proofs yet.
